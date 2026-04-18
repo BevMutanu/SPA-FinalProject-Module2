@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+form {
+  margin: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 250px;
+}
+
+button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+#results {
+  margin-top: 20px;
+}
+
+.resultCard {
+  background: white;
+  padding: 20px;
+  margin: 10px auto;
+  width: 60%;
+  border-radius: 8px;
+  transition: 0.2s ease;
+}
+
+.resultCard:hover {
+  transform: scale(1.02);
+}
+
+.meaning {
+  margin-top: 10px;
+}
+
+#errorMessage {
+  color: red;
+}
+
+.favorite {
+  color: green;
+  cursor: pointer;
+  margin: 5px 0;
+}
